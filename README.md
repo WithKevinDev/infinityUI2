@@ -2,8 +2,6 @@
 
 Liquid-glass Roblox UI library for **Infinity Hub**.
 
-Based on FishyUI (MIT) by Fishy Studios — Obsidian-compatible API.
-
 ## Load
 
 ```lua
@@ -34,7 +32,3 @@ Library:CreateWindow({ Title = "Infinity Hub", DefaultHubTabs = false })
 - `addons/ThemeManager.lua`
 - `addons/SaveManager.lua`
 - `src/` · `tools/` · `examples/`
-
-## Credits
-
-Fishy Studios (FishyUI) · Obsidian API · Infinity Hub
